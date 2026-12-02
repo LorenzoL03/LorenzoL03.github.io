@@ -2,7 +2,7 @@
 
 title: "Start from risk"
 date: 2026-12-01
-draft: false
+draft: true
 ---
 
 The idea for this article comes from [**this episode**](https://www.flirtingwithmodels.com/episodes/fy79708EesR) of Corey Hoffstein's podcast.
