@@ -1,0 +1,16 @@
+/* Descrizione più in alto, post più vicino alle icone */
+.first-entry {
+    min-height: 0;
+    margin: 24px 0 32px;
+}
+
+/* Nasconde lo spazio del titolo che hai tolto */
+.home-info .entry-header {
+    display: none;
+}
+
+.post-content math[display="block"],
+.post-content .katex-display {
+    margin-top: 16px;
+    margin-bottom: 28px;
+}

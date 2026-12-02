@@ -1,0 +1,30 @@
+baseURL: "https://LORENZOLABRUNA.github.io/"
+title: "Lorenzo Labruna"
+locale: it
+theme: ["PaperMod"]
+enableRobotsTXT: true
+
+params:
+  defaultTheme: auto
+  description: "Il sito personale di Lorenzo Labruna"
+  ShowReadingTime: true
+  homeInfoParams:
+    Content: >
+      Finance graduate in Milan, passionate about logic, finance, numbers and literature.
+      I'll take you through my path in personal finance.
+  socialIcons:
+    - { name: linkedin, url: "https://www.linkedin.com/in/lorenzo-labruna-908744224/"}
+
+menu:
+  main:
+    - { name: blog, pageRef: /posts, weight: 1 }
+    - { name: cv, pageRef: /cv, weight: 2 }
+    - { name: books, pageRef: /books, weight: 2 }
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [['$$', '$$']]
+          inline: [['\(', '\)']]
