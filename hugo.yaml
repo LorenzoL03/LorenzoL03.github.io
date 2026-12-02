@@ -18,7 +18,7 @@ params:
 menu:
   main:
     - { name: blog, pageRef: /posts, weight: 1 }
-    - { name: cv, pageRef: /cv, weight: 2 }
+  #  - { name: cv, pageRef: /cv, weight: 2 }
     - { name: books, pageRef: /books, weight: 2 }
 markup:
   goldmark:
