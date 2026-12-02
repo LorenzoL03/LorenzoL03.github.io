@@ -58,6 +58,4 @@ The reason I find all of this really interesting is because it overcomes the cla
 
 I feel it is pretty safe to say that, to obtain the best allocation with these features, you can't limit yourself at stocks and bonds but you need to take into account **different risk sources** to diversify your exposure, but I will have the opportunity to talk about this a lot in the blog.
 
-### Currently reading:
-[![Book](\extinction.webp)](https://www.amazon.it/Extinction-Thomas-Bernhard/dp/1400077613)
 
